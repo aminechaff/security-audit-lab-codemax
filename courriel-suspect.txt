@@ -1,0 +1,23 @@
+
+Objet : [Code un max] Vérification urgente de votre compte formateur
+Expéditeur affiché : Support Code un max <support@code-un-max-fr.verif-compte.net>
+Destinataire : Formateur de la plateforme Code un max
+
+Bonjour,
+
+Une activité inhabituelle a été détectée sur votre compte formateur Code un max.
+
+Pour éviter la suspension de votre accès aux supports de cours,
+vous devez vérifier votre compte dans les 30 prochaines minutes.
+
+Lien de vérification :
+https://code-un-max-fr.verif-compte.net/connexion
+
+Autres liens à examiner :
+https://code-un-max.fr.session-login.ru/
+https://xn--code-un-mx-8bb.fr/connexion
+https://code-un-max.fr@phishing-serveur.net/connexion
+
+Cordialement,
+Service de sécurité Code un max
+

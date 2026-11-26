@@ -1,0 +1,3 @@
+extension=.cybermax
+ransom_note=FICHIER BLOQUER - Simulation Pedagogique - 666
+contact=cybermax@example.invalid
